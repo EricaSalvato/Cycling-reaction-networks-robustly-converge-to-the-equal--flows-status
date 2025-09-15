@@ -2,6 +2,7 @@ This repository contains MATLAB codes accompanying the paper:
 
 **"Cycling reaction networks robustly converge to the equal–flows status"**  
 (submitted to *IEEE Transactions on Automatic Control*).
+
 *Authors: Franco Blanchini, Erica Salvato*
 
 The scripts implement and simulate chemical reaction networks under mass-action kinetics with cycling structures, showcasing convergence and counterexamples discussed in the paper.
