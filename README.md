@@ -36,3 +36,6 @@ The scripts implement and simulate chemical reaction networks under mass-action 
   where \(R = -\min(0, S^T)\).  
 
   The script simulates the system
+
+- **`2025_Cycling.pdf`**
+  Copy of the manuscript submitted to TAC
